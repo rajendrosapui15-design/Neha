@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Neha AI Holographic Dashboard</title>
+  <link type="text/plain" rel="author" href="/humans.txt" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div class="logo">✧ NEHA AI</div>
+      <div class="connection">
+        <span class="pulse"></span> <span id="systemConn">SYSTEM ONLINE</span>
+      </div>
+      <div class="topbar-actions">
+        <a href="/" class="nav-link">WORKSPACE</a>
+        <button id="themeBtn" type="button" onclick="toggleTheme()">THEME: HOLOGRAPHIC ◈</button>
+      </div>
+    </header>
+
+    <main class="dashboard">
+      <!-- LEFT PANEL -->
+      <aside class="panel left">
+        <h3>AI PROFILE</h3>
+
+        <div class="profile">
+          <div class="avatar-small">
+            <img
+              src="assets/neha-avatar.png"
+              alt="Neha AI Avatar"
+              referrerpolicy="no-referrer"
+            />
+          </div>
+          <div class="personality-heading">
+            <h2>NEHA AI</h2>
+            <p>Personal AI Assistant</p>
+            <span>Natural Female Voice • Multilingual</span>
+          </div>
+        </div>
+
+        <h3>SYSTEM STATUS</h3>
+        <div class="status">● AI Brain <b id="brainState">ONLINE</b></div>
+        <div class="status">● Always-On Mic <b id="micLoopState">ARMED</b></div>
+        <div class="status">● Speaker <b id="speakerState">ON</b></div>
+        <div class="status">● Network <b id="networkState">CONNECTED</b></div>
+
+        <h3>DEVICE CONNECTION</h3>
+        <div class="device">▣ Android <b>READY</b></div>
+        <div class="device">▣ Windows PC <b>READY</b></div>
+
+        <h3>AI SETTINGS</h3>
+        <button type="button" onclick="setCharacter()">Change Character</button>
+        <button id="alwaysOnMicBtn" type="button" onclick="toggleVoice()">Always-On Mic: ON</button>
+        <button id="speakerToggleBtn" type="button" onclick="toggleSpeaker()">Speaker: ON</button>
+      </aside>
+
+      <!-- CENTER PANEL -->
+      <section class="center">
+        <div class="character-area">
+          <div class="ring ring1"></div>
+          <div class="ring ring2"></div>
+          <div class="ring ring3"></div>
+
+          <div class="character" id="character">
+            <div class="head" id="cssCharacter">
+              <div class="hair"></div>
+              <div class="face">
+                <div class="eyes">●　●</div>
+                <div class="nose"></div>
+                <div class="mouth"></div>
+              </div>
+            </div>
+            <img
+              id="avatarCharacter"
+              src="assets/neha-avatar.png"
+              alt="Neha AI Hologram"
+              class="holo-portrait"
+              referrerpolicy="no-referrer"
+            />
+          </div>
+
+          <div class="character-name">
+            <h1>NEHA</h1>
+            <p>NATURAL FEMALE AI</p>
+          </div>
+        </div>
+
+        <div class="brain">
+          <div class="brain-core">AI<br />CORE</div>
+          <div class="brain-label">NEURAL NETWORK ACTIVE</div>
+        </div>
+
+        <div class="wave" id="wave">
+          <span></span><span></span><span></span>
+          <span></span><span></span><span></span>
+          <span></span><span></span><span></span>
+          <span></span><span></span><span></span>
+          <span></span>
+        </div>
+
+        <div class="voice-controls">
+          <button type="button" onclick="startVoice(true)">🎙 ALWAYS-ON MIC</button>
+          <button id="hudSpeakerBtn" type="button" onclick="toggleSpeaker()">🔊 SPEAKER: ON</button>
+          <button type="button" onclick="stopVoice()">■ PAUSE</button>
+        </div>
+
+        <p id="voiceStatus">NEHA AI READY · ALWAYS-ON ARMED</p>
+      </section>
+
+      <!-- RIGHT PANEL -->
+      <aside class="panel right">
+        <h3>AI CONVERSATION</h3>
+
+        <div id="authBox" class="auth-box">
+          <input
+            id="passcodeInput"
+            type="password"
+            placeholder="Operator passcode for Cloud AI..."
+            autocomplete="current-password"
+          />
+          <button type="button" onclick="unlockSession()">UNLOCK</button>
+        </div>
+
+        <div class="chat" id="chat">
+          <div class="bot-message">
+            Hello! I am Neha AI.<br />
+            How can I help you?
+          </div>
+        </div>
+
+        <div class="chat-input">
+          <input id="message" placeholder="Ask Neha AI..." />
+          <button type="button" onclick="sendMessage()">➤</button>
+        </div>
+
+        <h3>LANGUAGE MODE</h3>
+        <select id="language">
+          <option value="bn-IN">বাংলা</option>
+          <option value="en-IN">English</option>
+          <option value="hi-IN">हिन्दी</option>
+        </select>
+
+        <h3>AI MODULES</h3>
+        <div class="module">◈ Voice Engine</div>
+        <div class="module">◈ Memory Manager</div>
+        <div class="module">◈ AI Brain</div>
+        <div class="module">◈ Automation</div>
+      </aside>
+    </main>
+
+    <footer>
+      <span>NEHA AI • FUTURISTIC HOLOGRAPHIC INTERFACE</span>
+      <span id="clock"></span>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

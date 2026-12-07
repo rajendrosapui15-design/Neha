@@ -1,0 +1,8 @@
+{
+  "name": "Remix NEHA (2.0)",
+  "description": "Cross-platform AI assistant command workspace unifying Cloud AI reasoning, memory vault, allowlisted device control, code drafting, plugins, and signed update management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
